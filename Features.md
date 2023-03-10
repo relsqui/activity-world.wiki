@@ -39,3 +39,7 @@
 * Review flagged content reports
 * Remove inappropriate places
 * Suspend or ban users
+
+### By Priority
+
+See [project milestones](https://github.com/users/relsqui/projects/1/views/1).
