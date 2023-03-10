@@ -29,9 +29,10 @@
 * Flag inappropriate content
 
 #### Administration
-* Enable/disable user account creation (or review applications, grant invites, etc.)
-* Configure public description
-* Configure federated servers
+* Configure account creation (open? invites? applications?)
+* Configure server description
+* Configure place and item creation permission
+* Configure federation with other servers
 
 #### Safety
 * Configure rules
